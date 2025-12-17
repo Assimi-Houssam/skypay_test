@@ -19,6 +19,8 @@ public class Room {
         return roomID;
     }
 
+
+
     public String getType() {
         return switch (roomType) {
             case standard -> "standard room";
